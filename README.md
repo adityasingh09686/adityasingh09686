@@ -131,19 +131,6 @@ A web development project inspired by GitHub's interface and user experience.
 
 ---
 
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=adityasingh09686&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1"
-    width="100%"
-    alt="GitHub profile trophies"
-  />
-</p>
-
----
----
-
 ## 🎯 What I'm Working Towards
 
 - Building practical, end-to-end software projects.
